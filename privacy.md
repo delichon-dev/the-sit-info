@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-**Effective date:** 2026-05-05
+**Effective date:** 2026-05-06
 
 ## Summary
 The Sit is built to work without collecting personal data. The app does not collect, store, transmit, or sell personal information. All your sessions, notes, and settings stay on your device.
@@ -31,6 +31,10 @@ iOS may include this app's local data in your device backup (iCloud or iTunes / 
 
 - The app does not send your sessions, journal entries, or any other personal data to any server.
 - No background network features upload your data.
+
+## Apple Health (optional)
+
+If you enable Apple Health logging in Settings, each completed meditation session is written to the Mindful Minutes category in your iPhone's Apple Health database. iOS handles any cross-device sync via iCloud Health; The Sit itself does not transmit this data anywhere. The integration is write-only — The Sit never reads heart rate, HRV, or any other Health data. Disable the toggle at any time to stop new writes.
 
 ## In-app purchases
 
